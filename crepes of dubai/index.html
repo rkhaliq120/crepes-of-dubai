@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crêpes of Dubai — Menu</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--emerald:#0f766e;--emerald-700:#0a6a61;--gold:#eab308;--ink:#111827;--muted:#6b7280;--bg:#fffef9}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Poppins,system-ui,Segoe UI,Roboto,Arial,sans-serif;line-height:1.5}
+.container{max-width:1100px;margin:0 auto;padding:24px}
+header{position:sticky;top:0;background:#ffffffd9;backdrop-filter:blur(8px);border-bottom:1px solid #e5e7eb;z-index:10}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:46px;height:46px;border-radius:12px;background:conic-gradient(from 210deg,#fef3c7,#fde68a,#f59e0b);border:2px solid #facc15;box-shadow:0 8px 24px #0001}
+.title{font-weight:800;letter-spacing:.2px}.subtitle{font-size:12px;color:var(--muted)}
+nav a{text-decoration:none;color:var(--ink);font-weight:600;margin-left:18px}nav a:hover{color:var(--emerald)}
+.hero{display:grid;gap:22px;grid-template-columns:1.1fr .9fr;align-items:center;padding:44px 0}
+.badge{display:inline-block;background:var(--emerald);color:#fff;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:700}
+.hero h1{font-size:clamp(28px,4vw,44px);margin:10px 0 10px}.hero p{color:var(--muted);max-width:60ch}
+.cta{display:flex;gap:12px;margin-top:14px}.btn{background:var(--emerald);color:#fff;padding:12px 16px;border-radius:14px;font-weight:700;text-decoration:none}
+.btn.alt{background:#fff;color:var(--emerald);border:2px solid var(--emerald)}.btn:hover{background:var(--emerald-700)}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:18px;padding:16px;box-shadow:0 10px 30px #0000000a}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.section{margin:36px 0}
+h2{font-size:28px;margin:0 0 8px}.menu-category{margin-top:22px}
+.menu-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.item{display:block;border:1px solid #f0f0f0;border-radius:16px;background:#fff;padding:14px}
+.name{font-weight:800}.price{color:var(--emerald);font-weight:800;float:right}
+.desc{font-size:14px;color:var(--muted);margin-top:4px}.mods{margin-top:8px;font-size:12px;color:#374151}
+.qr-wrap{display:grid;place-items:center;border:1px dashed #e5e7eb;border-radius:16px;padding:16px;background:#fffbeb}
+.note{font-size:12px;color:#6b7280}.footer{margin-top:36px;padding:24px 0;border-top:1px solid #e5e7eb;color:#374151}
+@media(max-width:980px){.hero{grid-template-columns:1fr}.menu-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="container" style="display:flex;align-items:center;justify-content:space-between">
+    <div class="brand">
+      <div class="logo" aria-hidden="true"></div>
+      <div>
+        <div class="title">Crêpes of Dubai</div>
+        <div class="subtitle">Crêpes • Kunafa • Dessert Cups</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#menu">Menu</a>
+
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="hero">
+    <div>
+      <span class="badge">SCAN • ORDER • ENJOY</span>
+      <h1>Real Pistachio. Fresh Crêpes. <span style="color:var(--gold)">Dubai flavor.</span></h1>
+      <div class="cta">
+        <a class="btn" href="#menu">View Menu</a>
+      </div>
+      <div class="section grid-3">
+    
+    </div>
+    <div class="qr-wrap">
+      <div style="text-align:center">
+        <h3 style="margin:0 0 8px">Scan for Menu</h3>
+        <!-- Replace URL after you publish -->
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=https://REPLACE-ME-WITH-YOUR-LIVE-LINK" alt="QR code to menu" width="220" height="220">
+        <div class="note">After you publish, replace the URL in the image src with your live link.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu" class="section">
+    <h2>Menu</h2>
+
+    <!-- Mini Pancakes -->
+    <div class="menu-category">
+      <h3 style="margin:10px 0 6px">Mini Pancakes</h3>
+      <div class="menu-grid">
+        <article class="item">
+          <div class="name">15 Dubai Chocolate Mini Pancakes <span class="price">$12.00</span></div>
+          <div class="desc">Fluffy mini pancakes covered in Nutella, pistachio cream, and crispy kataifi.</div>
+          <div class="mods"><b>Modifiers:</b> Pistachio Cream (+$1 Extra/Light/None), Chocolate (+$1.50 Extra/Light/None), Add Strawberries (+$1.50), Add Banana (+$1.50)</div>
+        </article>
+      </div>
+    </div>
+
+    <!-- Crepes -->
+    <div class="menu-category">
+      <h3 style="margin:10px 0 6px">Crêpes</h3>
+      <div class="menu-grid">
+        <article class="item">
+          <div class="name">Banana Biscoff Crêpe <span class="price">$12.00</span></div>
+          <div class="desc">Crêpe filled and topped with Biscoff sauce, Biscoff cookie crumble, white chocolate, and sliced banana.</div>
+          <div class="mods"><b>Modifiers:</b> Chocolate (+$1 Extra/Light/None), Biscoff Sauce (+$1 Extra/Light/None), Banana (+$1.50 Extra/Light/None), Add Strawberries (+$1.50)</div>
+        </article>
+
+        <article class="item">
+          <div class="name">Strawberry Nutella Crêpe <span class="price">$12.00</span></div>
+          <div class="desc">Crêpe filled and topped with sliced strawberries and Nutella.</div>
+          <div class="mods"><b>Modifiers:</b> Chocolate (+$1 Extra/Light/None), Strawberries (+$1.50 Extra/None), Add Banana (+$1.50)</div>
+        </article>
+
+        <article class="item">
+          <div class="name">Dubai Chocolate Crêpe <span class="price">$13.00</span></div>
+          <div class="desc">Crêpe topped with crispy kunafa, pistachio cream, Nutella, and ground pistachios.</div>
+          <div class="mods"><b>Modifiers:</b> Pistachio Cream (+$1 Extra/Light/None), Chocolate (+$1.50 Extra/Light/None), Add Strawberries (+$1.50), Add Banana (+$1.50)</div>
+        </article>
+
+        <article class="item">
+          <div class="name">Nutella Crêpe <span class="price">$11.00</span></div>
+          <div class="desc">Classic crêpe generously filled and topped with Nutella.</div>
+          <div class="mods"><b>Modifiers:</b> Chocolate (+$1.50 Extra/Light/None)</div>
+        </article>
+      </div>
+    </div>
+
+    <!-- Dessert Cups -->
+    <div class="menu-category">
+      <h3 style="margin:10px 0 6px">Dessert Cups</h3>
+      <div class="menu-grid">
+        <article class="item">
+          <div class="name">Dubai Chocolate Strawberry Cup <span class="price">$14.00</span></div>
+          <div class="desc">Strawberries cut in half and covered in melted Nutella chocolate, pistachio cream, and crispy kataifi.</div>
+          <div class="mods"><b>Modifiers:</b> Pistachio Cream (+$1 Extra/Light/None), Chocolate (+$1 Extra/Light/None)</div>
+        </article>
+
+        <article class="item">
+          <div class="name">White Chocolate Strawberry Cup <span class="price">$13.00</span></div>
+          <div class="desc">Strawberries cut in half and covered in melted <b>Belgian white chocolate</b>.</div>
+          <div class="mods"><b>Modifiers:</b> White Chocolate (+$1 Extra/Light/None)</div>
+        </article>
+
+        <article class="item">
+          <div class="name">Chocolate Strawberry Cup <span class="price">$12.00</span></div>
+          <div class="desc">Strawberries cut in half and topped with melted Nutella.</div>
+          <div class="mods"><b>Modifiers:</b> Chocolate (+$1 Extra/Light/None)</div>
+        </article>
+
+        <article class="item">
+          <div class="name">Biscoff Strawberry Cup <span class="price">$14.00</span></div>
+          <div class="desc">Strawberries cut in half and covered in melted Belgian white chocolate, Lotus Biscoff sauce, and Biscoff cookie crumble.</div>
+          <div class="mods"><b>Modifiers:</b> White Chocolate (+$1 Extra/Light/None), Biscoff Sauce (+$1 Extra/Light/None)</div>
+        </article>
+      </div>
+    </div>
+
+    <!-- Kunafa -->
+    <div class="menu-category">
+      <h3 style="margin:10px 0 6px">Kunafa</h3>
+      <div class="menu-grid">
+        <article class="item">
+          <div class="name">Strawberry Nutella Kunafa <span class="price">$12.00</span></div>
+          <div class="desc">Crispy shredded phyllo dough soaked in sweet syrup, topped with fresh strawberries and a rich drizzle of Nutella.</div>
+          <div class="mods"><b>Modifiers:</b> Chocolate (+$1 Extra/Light/None), Strawberries (+$1 Extra/None), Add Banana (+$1)</div>
+        </article>
+
+        <article class="item">
+          <div class="name">Dubai Chocolate Kunafa <span class="price">$13.00</span></div>
+          <div class="desc">Kunafa topped with pistachio cream, crushed pistachios and Nutella with strawberries on the side. <span class="note">Prep ~10 min.</span></div>
+          <div class="mods"><b>Modifiers:</b> Pistachio Cream (+$1 Extra/Light/None), Chocolate (+$1 Extra/Light/None), Strawberries (+$1 Extra/None), Add Banana (+$1)</div>
+        </article>
+
+        <article class="item">
+          <div class="name">Banana Biscoff Kunafa <span class="price">$13.00</span></div>
+          <div class="desc">Crispy shredded phyllo with sweet cheese filling, soaked in syrup, topped with bananas, Lotus Biscoff sauce, white chocolate, and Biscoff crumbs. <span class="note">Prep ~10 min.</span></div>
+          <div class="mods"><b>Modifiers:</b> White Chocolate (+$1 Extra/Light/None), Biscoff Sauce (+$1 Extra/Light/None), Banana (+$1 Extra/Light/None), Add Strawberries (+$1)</div>
+        </article>
+
+        <article class="item">
+          <div class="name">Plain Kunafa <span class="price">9.00</span></div>
+          <div class="desc">Traditional crispy kunafa soaked in sweet syrup.</div>
+        </article>
+      </div>
+    </div>
+
+  </section>
+
+ 
+
+    
+
+  <div class="footer">
+    <div class="note">© <span id="year"></span> Crêpes of Dubai — All rights reserved.</div>
+  </div>
+
+</main>
+<script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+</body>
+</html>
